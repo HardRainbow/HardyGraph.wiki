@@ -34,3 +34,5 @@ The whole Strength of HardyGraph, its parametric Structure design [open Page](ht
 ***
 
 Under Construction 
+
+Send me a Massage if there are any questions
