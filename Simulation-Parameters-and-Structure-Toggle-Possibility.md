@@ -11,7 +11,7 @@
 *   wess = 48; //Width for simulated Engine Single Shaft
 *     wesss = 24; //Shaft Lenght
 
-The only existing simulated Objects are the Nema-Engines. These values are from a single- and dualshaft Nema 17 Stepper-Engine with mounted 20tooth GT2 Pulley. 
+These are the simulated Engines for every Axis in the Machine, every Structure will get its width parameter of a mounted Engine from this values. There is no option for separating engines of different axes at the moment! These values are from a single- and dualshaft Nema 17 Stepper-Engine with mounted 20tooth GT2 Pulley. 
 
 *   //Simulation Parameter
 *   drivex = 50; //Drive X (Value 0-100)
