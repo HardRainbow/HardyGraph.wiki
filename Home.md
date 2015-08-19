@@ -1,7 +1,8 @@
 Welcome to the HardyGraph wiki!
 
 ### Standard values
-These are my standard values with every parameter as it is used in the HardyGraph.scad and my Printer with an 0.4mm Nozzle. 
+These are my standard values with every parameter as it is used in the HardyGraph.scad and my Printer with an 0.4mm Nozzle. Be aware: it takes about 3,2 kg ABS for printing this ;-) (Most of it was printed with 70% Infill, that's not really necessary I guess)
+
 * Smooth-Rods Y - Axis: 10mm
 * Smooth-Rods Z - Axis: 10mm
 * Smooth-Rods X - Axis: 8mm
