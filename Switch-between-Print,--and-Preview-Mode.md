@@ -1,5 +1,3 @@
-
-## Switch between Print,- and Preview-Mode
 * printmode = true; // Printmode active
 * printmode = false; // Show whole Structure
 
