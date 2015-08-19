@@ -12,7 +12,7 @@ These are my standard values with every parameter as it is used in the HardyGrap
 * Pulley: 20tooth Pulley for GT2 Belt
 * Bearings: LM8UU, LM10UU, 608ZZ
 
-**You will get the right length of every Smooth-Rod / Threaded-Rod at the OpenSCAD-Console every time you recalculate the HardyGraph.scad **
+**You will get the right length of every Smooth-Rod / Threaded-Rod at the OpenSCAD-Console every time you render the HardyGraph.scad **
 
 # Description of every Command - Page
 
