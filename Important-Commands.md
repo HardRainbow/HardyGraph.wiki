@@ -1,5 +1,3 @@
-# Important Commands
-
 ## Basic Commands
 
 * $fn = 80; //Whole Resolution of the Models 
