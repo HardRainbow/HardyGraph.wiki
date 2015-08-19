@@ -1,3 +1,12 @@
+## Calibration Tool
+
+* //Calibration Tool
+* printtestsizes = true; // Print Test-Sizes (Test Linear-Bearing/Smooth-Rod, Smooth-Rod Clamp, Threaded Rod Fitting, Nut-Trap)
+* printtestsizesh = 10; // Print Test-Sizes Hight
+* printtestsizesd = 10; // Print Test-Sizes Distances
+
+Before you print anything, you should get a preview print of very important parts. These counts Linear-Bearings, Smooth-Rods (Y-Axis), Threaded-Rods (Ground-Frame), Nut-Traps. Notice: The linear Bearing are from the X-Axis Carrier -> Orientate on the Smooth-Rod size of the X-Axis. Be sure the "printmode = true" if you want to print these calibrating Structures.  
+
 ## Basic Commands
 
 * $fn = 80; //Whole Resolution of the Models 
@@ -21,7 +30,14 @@ This is the size of the whole Frame-Structure made of Threaded Rods. "dotra" is 
 
 * aotr = 12; //Add of Threaded Rod at the ends for Nuts and Spacers
 
-This is the additional space at the ends of the Threaded Rods for additional Nuts and Spacers. I got some good results with that value of 12, add more if you want more space for readjustments. (Warning: I took this for 8mm Threaded-Rods, you need more at a bigger rod diameter). 
+This is the additional space at the ends of the Threaded Rods for additional Nuts and Spacers. I got some good results with that value of 12, add more if you want more space for readjustments. (Warning: I took this for 8mm Threaded-Rods, you need more at a bigger rod diameter).
+
+* //Workpiece Size
+* wowp = 760; //Width of Workplace
+* lowp = 460; //Length of Workplace
+* howp = 304; //Height of Workplace
+
+This values will define the inner Work-Area (everything that can get in motion). WARNING: These are not the sizes of the "reachable area". A not 100% reliable export of the real workspace of the Extruder-Nozzle will be exported in the OpenSCAD-Console.
 
 ## Simulation Parameter
 
