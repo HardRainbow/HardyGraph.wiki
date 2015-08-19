@@ -28,6 +28,9 @@ Allow you to print each part separately if set "true"
 Nema-Engine Sizes and helpful Sturcture Toggle possibilitys 
 [open Page](https://github.com/HardRainbow/HardyGraph/wiki/Simulation-Parameters-and-Structure-Toggle-Possibility)
 
+## Size Definition
+The whole Strength of HardyGraph, its parametric Structure design 
+
 ***
 
 Under Construction 
