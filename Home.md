@@ -1,5 +1,19 @@
 Welcome to the HardyGraph wiki!
 
+### Standard values
+These are my standard values with every parameter as it is used in the HardyGraph.scad and my Printer with an 0.4mm Nozzle. 
+* Smooth-Rods Y - Axis: 10mm
+* Smooth-Rods Z - Axis: 10mm
+* Smooth-Rods X - Axis: 8mm
+* Ground-Frame Threaded-Rods: 8mm
+* Upper-Frame column Threaded Rods: 10mm
+* Brace of Structure Threaded Rods: 8mm
+* Belt: Standard GT2 Belt 7mm width
+* Pulley: 20tooth Pulley for GT2 Belt
+* Bearings: LM8UU, LM10UU, 608ZZ
+
+**You will get the right length of every Smooth-Rod / Threaded-Rod at the OpenSCAD-Console every time you recalculate the HardyGraph.scad **
+
 # Description of every Command - Page
 
 ## Important Commands
