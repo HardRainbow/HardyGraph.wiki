@@ -25,6 +25,15 @@ This is the size of the whole Frame-Structure made of Threaded Rods. "dotra" is 
 
 This is the additional space at the ends of the Threaded Rods for additional Nuts and Spacers. I got some good results with that value of 12, add more if you want more space for readjustments. (Warning: I took this for 8mm Threaded-Rods, you need more at a bigger rod diameter). 
 
+## Simulation Parameter
+
+*   //Simulation Parameter
+*   drivex = 50; //Drive X (Value 0-100)
+*   drivey = 50; //Drive Y (Value 0-100)
+*   drivez = 50; //Drive Z (Value 0-100)
+
+With these command you can "drive" your X / Y / Z Axes. They do not perfectly stop at their very physical end. I don't put much energy in this possibility, its just for check if something collides eventually. You have to check this until you print extract your stl files for printing!!!
+
 
 ***
 
