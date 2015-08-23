@@ -15,6 +15,13 @@ These are my standard values with every parameter as it is used in the HardyGrap
 
 **You will get the right length of every Smooth-Rod / Threaded-Rod at the OpenSCAD-Console every time you render the HardyGraph.scad **
 
+### Colour Description of OpenScad Model-Viewer
+* Silver // Smooth-Rods
+* Blue // Threaded-Rods
+* Black // Nema-Engines
+* Purple // Belts (the Belts of the upper Structure will not be drawn, because it was to hard for me to place them correctly ;-) )
+* Everything else // ABS ;-) 
+
 # Description of every Command - Page
 
 ## Important Commands
